@@ -79,6 +79,9 @@ kolam rules let through only digits that still make a real kolam. It is converte
 on WebAssembly in a background thread, so **everything happens inside your browser**: the photo
 never leaves your device.
 
+Download the [Kolam Core model on Hugging Face](https://huggingface.co/siv4kumaru/kolam-core)
+for the ONNX weights, inference configuration, and model card.
+
 <div align="center">
 
 ### [**▶ Try it on a kolam**](https://techonebytwo.com/siv4kumaru/kolam_labs/index.html) · [How it works](https://techonebytwo.com/siv4kumaru/kolam_labs/how.html)
