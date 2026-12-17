@@ -7,6 +7,7 @@
 ## 👉 [**Try it live → techonebytwo.com/siv4kumaru/kolam_labs**](https://techonebytwo.com/siv4kumaru/kolam_labs/index.html) 👈
 
 [![Try Kolam Core live](https://img.shields.io/badge/▶_Try_it_live-Kolam_Core-FACC15?style=for-the-badge&labelColor=0B1F1B)](https://techonebytwo.com/siv4kumaru/kolam_labs/index.html)
+[![Download the Kolam Core model on Hugging Face](https://img.shields.io/badge/Hugging_Face-Download_model-FACC15?style=for-the-badge&logo=huggingface&labelColor=0B1F1B)](https://huggingface.co/siv4kumaru/kolam-core)
 
 <img src="docs/readme/drawing.gif" width="440" alt="a kolam drawing itself: dots first, then the lines">
 
